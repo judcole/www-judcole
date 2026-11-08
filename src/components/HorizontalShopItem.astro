@@ -18,18 +18,16 @@ import { Image } from "astro:assets"
 <div class="bg-base-100 rounded-lg transition ease-in-out hover:scale-[102%] hover:shadow-xl">
     <a href={url}>
         <div class="hero-content flex-col md:flex-row">
-            {
-                img && (
-                    <Image
-                        width={750}
-                        height={422}
-                        format="webp"
-                        src={img}
-                        alt={title}
-                        class="max-w-full rounded-lg md:max-w-[13rem]"
-                    />
-                )
-            }
+            {img && (
+                <Image
+                    width={750}
+                    height={422}
+                    format="webp"
+                    src={img}
+                    alt={title}
+                    class="max-w-full rounded-lg md:max-w-[13rem]"
+                />
+            )}
             <div class="w-full grow p-5 md:p-0">
                 <h1 class="text-xl font-bold">
                     {title}

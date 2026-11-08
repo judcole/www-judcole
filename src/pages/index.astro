@@ -35,30 +35,31 @@ const last_posts = posts.slice(0, 3)
                 </p>
                 <ul class="mx-6 mt-4 mb-4 grid list-disc gap-2">
                     <li>
-                        <span class="font-bold">Built and led</span> the Software Development, QA, and DevOps organization
-                        of a cutting-edge interpretation and translation company that grew from less than $100m
-                        to ~$300m in annual revenue in 2 years.
+                        <span class="font-bold">Built and led</span> the Software Development, QA, and DevOps
+                        organization of a cutting-edge interpretation and translation company that grew from
+                        less than $100m to ~$300m in annual revenue in 2 years.
                     </li>
                     <li>
-                        <span class="font-bold">Co-founded and led</span> several software startups, including a
-                        fully self-funding and profitable builder of software development tools for almost 10 years
-                        that we grew to 25+ people who supported over 50,000 paying customers throughout the world
-                        from three separate locations in the USA and the UK.
+                        <span class="font-bold">Co-founded and led</span> several software startups, including
+                        a fully self-funding and profitable builder of software development tools for almost
+                        10 years that we grew to 25+ people who supported over 50,000 paying customers
+                        throughout the world from three separate locations in the USA and the UK.
                     </li>
                     <li>
-                        <span class="font-bold">Built and led</span> the teams that designed and delivered on schedule
-                        the tablet-based assessment system for the US National Assessment of Educational Progress
-                        (NAEP) Technology Based Assessment administered to over 130,000 students across America
-                        in 2015.
+                        <span class="font-bold">Built and led</span> the teams that designed and delivered on
+                        schedule the tablet-based assessment system for the US National Assessment of
+                        Educational Progress (NAEP) Technology Based Assessment administered to over 130,000
+                        students across America in 2015.
                     </li>
                     <li>
-                        <span class="font-bold">Created and developed</span> multiple commercial software development
-                        tools purchased by over 75,000 developers at 20,000 software development companies around
-                        the world.
+                        <span class="font-bold">Created and developed</span> multiple commercial software
+                        development tools purchased by over 75,000 developers at 20,000 software development
+                        companies around the world.
                     </li>
                     <li>
-                        <span class="font-bold">Led the technical efforts</span> for the winning proposal for a
-                        $64 million technology contract with the US National Center for Educational Statistics (NCES).
+                        <span class="font-bold">Led the technical efforts</span> for the winning proposal for
+                        a $64 million technology contract with the US National Center for Educational
+                        Statistics (NCES).
                     </li>
                 </ul>
             </text>
@@ -84,29 +85,31 @@ const last_posts = posts.slice(0, 3)
                     <span class="font-bold pr-1">
                         Transformation of business challenges into reliable and scalable solutions:
                     </span>
-                    Innovative creator of technology- based strategies and solutions that provide optimal value
-                    for an organization and its customers.
+                    Innovative creator of technology- based strategies and solutions that provide optimal
+                    value for an organization and its customers.
                 </li>
                 <li>
                     <span class="font-bold pr-1">Visionary and inspirational IT leadership:</span>
-                    Enthusiastic driver of organizational, team and personal evolution through team building, empowerment,
-                    and mentoring to create a culture of success and achievement.
+                    Enthusiastic driver of organizational, team and personal evolution through team building,
+                    empowerment, and mentoring to create a culture of success and achievement.
                 </li>
                 <li>
                     <span class="font-bold pr-1">Exceptional results exceeding expectations:</span>
-                    Committed goal- and result-oriented pioneer of cutting-edge techniques and technologies to enhance
-                    operational efficiency, reliability and profitability while reducing associated risk.
+                    Committed goal- and result-oriented pioneer of cutting-edge techniques and technologies to
+                    enhance operational efficiency, reliability and profitability while reducing associated
+                    risk.
                 </li>
                 <li>
                     <span class="font-bold pr-1">Clear communication:</span>
-                    Skilled speaker and writer with international and multi-cultural experience in business development,
-                    proposal writing, product briefing, public speaking, training, and authoring technical manuals.
+                    Skilled speaker and writer with international and multi-cultural experience in business
+                    development, proposal writing, product briefing, public speaking, training, and authoring
+                    technical manuals.
                 </li>
                 <li>
                     <span class="font-bold pr-1">Far reaching technical expertise:</span>
-                    Knowledgeable problem solver and builder of technical solutions for Cloud (AWS, Azure, GCP),
-                    Mobile (Android, iOS), Web, Desktop (Windows, Linux, macOS), and Virtual (Docker, VMware, VirtualBox,
-                    Xen) platforms and environments.
+                    Knowledgeable problem solver and builder of technical solutions for Cloud (AWS, Azure,
+                    GCP), Mobile (Android, iOS), Web, Desktop (Windows, Linux, macOS), and Virtual (Docker,
+                    VMware, VirtualBox, Xen) platforms and environments.
                 </li>
             </ul>
             <p class="mb-2">
@@ -120,20 +123,18 @@ const last_posts = posts.slice(0, 3)
 
     <div class="mt-5 mb-5 w-full text-3xl font-bold">Latest blog posts</div>
 
-    {
-        last_posts.map((post) => (
-            <>
-                <HorizontalCard
-                    title={post.data.title + " (" + formatDate(post.data.pubDate) + ")"}
-                    img="/blog.svg"
-                    imgWidth="50"
-                    desc={post.data.description}
-                    url={"/blog/" + createSlug(post.data.title, post.id) + "/"}
-                    target="_self"
-                    badge={post.data.badge}
-                />
-                <div class="divider my-0" />
-            </>
-        ))
-    }
+    {last_posts.map((post) => (
+        <>
+            <HorizontalCard
+                title={post.data.title + " (" + formatDate(post.data.pubDate) + ")"}
+                img="/blog.svg"
+                imgWidth="50"
+                desc={post.data.description}
+                url={"/blog/" + createSlug(post.data.title, post.id) + "/"}
+                target="_self"
+                badge={post.data.badge}
+            />
+            <div class="divider my-0" />
+        </>
+    ))}
 </BaseLayout>

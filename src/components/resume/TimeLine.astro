@@ -10,20 +10,18 @@ const { company, link, subtitle, title } = Astro.props
     <div class="px-5">
         <h3 class="mb-1 font-semibold">
             {title}
-            {
-                company && (
-                    <span class="pl-1">
-                        at{" "}
-                        {link ? (
-                            <a href={link} target="_blank'">
-                                {company}
-                            </a>
-                        ) : (
-                            { company }
-                        )}
-                    </span>
-                )
-            }
+            {company && (
+                <span class="pl-1">
+                    at{" "}
+                    {link ? (
+                        <a href={link} target="_blank'">
+                            {company}
+                        </a>
+                    ) : (
+                        { company }
+                    )}
+                </span>
+            )}
         </h3>
         <span class="text-sm font-light">{subtitle}</span>
         <p class="my-2 text-justify">
