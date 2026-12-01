@@ -128,9 +128,16 @@ The timeline components are used to confirm the CV.
 The cards are primarily used for the Project and the Blog components. They include a picture, a title, and a description.
 
 ```html
-<HorizontalCard title="Card Title" img="image_url" desc="Description" url="Link
-URL" target="Optional link target (_blank default)" badge="Optional badge"
-tags={['Array','of','tags']} />
+<HorizontalCard
+    title="Card Title"
+    img="image_url"
+    desc="Description"
+    url="Link
+URL"
+    target="Optional link target (_blank default)"
+    badge="Optional badge"
+    tags="{['Array','of','tags']}"
+/>
 ```
 
 #### HorizontalCard Shop Item
