@@ -1,10 +1,10 @@
-import rss from "@astrojs/rss"
-import { getCollection } from "astro:content"
+import rss from "@astrojs/rss";
+import { getCollection } from "astro:content";
 
-import { SITE_DESCRIPTION, SITE_TITLE } from "../config"
+import { SITE_DESCRIPTION, SITE_TITLE } from "../config";
 
 export async function get() {
-  const blog = await getCollection("blog")
+  const blog = await getCollection("blog");
   return rss({
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
@@ -15,5 +15,5 @@ export async function get() {
       description: post.data.description,
       link: `/blog/${post.id}/`,
     })),
-  })
+  });
 }

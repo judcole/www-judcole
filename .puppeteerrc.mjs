@@ -13,4 +13,4 @@ export default {
   firefox: {
     skipDownload: true,
   },
-}
+};

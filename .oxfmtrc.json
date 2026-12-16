@@ -1,13 +1,5 @@
 {
-    "$schema": "./node_modules/oxfmt/configuration_schema.json",
-    "ignorePatterns": [],
-    "trailingComma": "es5",
-    "semi": false,
-    "printWidth": 120,
     "experimentalSortImports": {
-        "ignoreCase": true,
-        "newlinesBetween": true,
-        "order": "asc",
         "groups": [
             ["builtin", "external"],
             ["type-builtin", "type-external"],
@@ -16,15 +8,21 @@
             ["parent", "sibling", "index"],
             ["style"]
         ],
-        "internalPattern": ["@/"]
+        "ignoreCase": true,
+        "internalPattern": ["@/"],
+        "newlinesBetween": true,
+        "order": "asc"
     },
+    "ignorePatterns": [],
     "overrides": [
         {
             "files": ["*.json", "*.md", "*.mdx"],
             "options": {
-                "printWidth": 100,
                 "tabWidth": 4
             }
         }
-    ]
+    ],
+    "printWidth": 100,
+    "semi": true,
+    "trailingComma": "es5"
 }

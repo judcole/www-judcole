@@ -1,6 +1,6 @@
-import { defineCollection } from "astro/content/config"
-import { glob } from "astro/loaders"
-import { z } from "astro/zod"
+import { defineCollection } from "astro/content/config";
+import { glob } from "astro/loaders";
+import { z } from "astro/zod";
 
 const blogSchema = z.object({
   title: z.string(),
@@ -15,7 +15,7 @@ const blogSchema = z.object({
       message: "tags must be unique",
     })
     .optional(),
-})
+});
 
 const storeSchema = z.object({
   title: z.string(),
@@ -28,21 +28,21 @@ const storeSchema = z.object({
   badge: z.string().optional(),
   checkoutUrl: z.string().optional(),
   heroImage: z.string().optional(),
-})
+});
 
-export type BlogSchema = z.infer<typeof blogSchema>
-export type StoreSchema = z.infer<typeof storeSchema>
+export type BlogSchema = z.infer<typeof blogSchema>;
+export type StoreSchema = z.infer<typeof storeSchema>;
 
 const blogCollection = defineCollection({
   loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/blog" }),
   schema: blogSchema,
-})
+});
 const storeCollection = defineCollection({
   loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/store" }),
   schema: storeSchema,
-})
+});
 
 export const collections = {
   blog: blogCollection,
   store: storeCollection,
-}
+};
