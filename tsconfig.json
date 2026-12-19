@@ -1,5 +1,5 @@
 /*
-    2026-07-29 TypeScript configuration
+    2026-12-16 TypeScript configuration
 */
 
 {
@@ -20,5 +20,7 @@
         "sourceMap": true,
         "strictNullChecks": true,
         "verbatimModuleSyntax": true
-    }
+    },
+    "exclude": ["dist"],
+    "include": [".astro/types.d.ts", "**/*"]
 }
