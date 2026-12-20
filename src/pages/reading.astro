@@ -1,5 +1,5 @@
 ---
-// 2026-05-10   Jud Cole Portfolio Books page
+// 2026-12-20   Jud Cole Portfolio Recent Reading page
 
 // spell-checker: ignore architecting componentized residuality
 
@@ -7,11 +7,28 @@ import HorizontalCard from "../components/HorizontalCard.astro"
 import BaseLayout from "../layouts/BaseLayout.astro"
 ---
 
-<BaseLayout title="Books" sideBarActiveItemID="books">
+<BaseLayout title="Recommended reading" sideBarActiveItemID="books">
     <div>
-        <div class="mb-5 w-full text-3xl font-bold">Recently Read Books</div>
+        <div class="mb-5 w-full text-3xl font-bold">Current and recent reading</div>
     </div>
 
+    <HorizontalCard
+        title="Decision Making in Uncertain Times: Tony Fish"
+        img="/book.svg"
+        imgWidth="50"
+        desc="Provides models and tools to navigate complexity with wisdom rather than fight it with false certainty."
+        url="https://www.amazon.com/gp/product/B0CR8JDKHF"
+        badge="New"
+    />
+    <div class="divider my-0"></div>
+    <HorizontalCard
+        title="The Proof in the Code: How a Truth Machine Is Transforming Math and AI: Kevin Hartnett"
+        img="/book.svg"
+        imgWidth="50"
+        desc="Tells the inside story of Lean, a computer program that answers the age-old question: How do you know if something is true?"
+        url="https://www.amazon.com/gp/product/B0FR6XDV8C"
+    />
+    <div class="divider my-0"></div>
     <HorizontalCard
         title="Laws of Software Engineering: Milan Milanovic"
         img="/book.svg"
@@ -20,7 +37,11 @@ import BaseLayout from "../layouts/BaseLayout.astro"
         url="https://www.amazon.com/gp/product/B0GXH5JYVP"
         badge="Reading"
     />
-    <div class="divider my-0"></div>
+
+    <div>
+        <div class="mt-5 mb-5 w-full text-3xl font-bold">Recommended books</div>
+    </div>
+
     <HorizontalCard
         title="Geographically Distributed Agile Teams: Johanna Rothman and Mark Kilby"
         img="/book.svg"
@@ -28,11 +49,7 @@ import BaseLayout from "../layouts/BaseLayout.astro"
         desc="In this book, Johanna and Mark take you back to agile and lean principles and help you think how your team can adapt their culture, practices, and virtual workspace to continuously deliver."
         url="https://pragprog.com/titles/d-rkteams/from-chaos-to-successful-distributed-agile-teams/"
     />
-
-    <div>
-        <div class="mt-5 mb-5 w-full text-3xl font-bold">Recommended Books</div>
-    </div>
-
+    <div class="divider my-0"></div>
     <HorizontalCard
         title="Infrastructure as Code, Third Edition: Kief Morris"
         img="/book.svg"
@@ -59,7 +76,7 @@ import BaseLayout from "../layouts/BaseLayout.astro"
     <div class="divider my-0"></div>
 
     <div>
-        <div class="mt-5 mb-5 w-full text-3xl font-bold">Interesting Reads</div>
+        <div class="mt-5 mb-5 w-full text-3xl font-bold">Interesting reads</div>
     </div>
 
     <HorizontalCard
@@ -92,12 +109,11 @@ import BaseLayout from "../layouts/BaseLayout.astro"
         imgWidth="50"
         desc="GenAI is fundamentally changing the world of software development like nothing since the internet. Vibe Coding is a first-of-its-kind, groundbreaking book that shows developers how to embrace this new frontier."
         url="https://www.amazon.com/gp/product/B0DQ5SVH4Y"
-        badge="New"
     />
     <div class="divider my-0"></div>
 
     <div>
-        <div class="mt-5 mb-5 w-full text-3xl font-bold">Reference Books</div>
+        <div class="mt-5 mb-5 w-full text-3xl font-bold">Reference books</div>
     </div>
 
     <HorizontalCard

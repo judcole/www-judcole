@@ -1,25 +1,85 @@
 ---
-// 2026-07-29   Jud Cole Portfolio Resume page
+// 2026-12-20   Jud Cole Portfolio Projects page
 
-// spell-checker: ignore tauri
+// spell-checker: ignore scaleway tauri
 
 import HorizontalCard from "../components/HorizontalCard.astro"
 import BaseLayout from "../layouts/BaseLayout.astro"
 ---
 
-<BaseLayout title="Projects" sideBarActiveItemID="projects">
+<BaseLayout title="Recent projects" sideBarActiveItemID="projects">
     <div>
-        <div class="mb-5 w-full text-3xl font-bold">WIP coming soon . . .</div>
+        <div class="mb-5 w-full text-3xl font-bold">Recent projects</div>
+    </div>
+
+    <div class="mb-5">
+        <p class="mb-2">
+            All project repos are hosted on my own self-managed{" "}
+            <a href="https://about.gitea.com/" target="_blank" class="font-bold link">
+                Gitea
+            </a>{" "}
+            installation on{" "}
+            <a href="https://www.scaleway.com" target="_blank" class="font-bold link">
+                Scaleway
+            </a>{" "}
+            and are also all mirrored to my personal developer account on{" "}
+            <a href="https://github.com/" target="_blank" class="font-bold link">
+                GitHub
+            </a>
+            .
+        </p>
+        <p class="mb-2">
+            Comprehensive unit tests and modern linting and static code analysis tools such as{" "}
+            <a href="https://clippy.rust-lang.org/" target="_blank" class="font-bold link">
+                clippy
+            </a>
+            ,{" "}
+            <a href="https://eslint.org/" target="_blank" class="font-bold link">
+                eslint
+            </a>
+            , and{" "}
+            <a href="https://www.oxcjs.com/guide/usage/linter.html" target="_blank" class="font-bold link">
+                oxlint
+            </a>{" "}
+            are run locally on a frequent basis as part of the daily development process, and all identified
+            issues are immediately resolved before code is committed or pushed.
+        </p>
+        <p class="mb-2">
+            All pushed commits and PRs are automatically scanned with{" "}
+            <a href="https://www.greptile.com/" target="_blank" class="font-bold link">
+                Greptile
+            </a>
+            ,{" "}
+            <a href="https://www.coderabbit.ai/" target="_blank" class="font-bold link">
+                CodeRabbit
+            </a>
+            , and{" "}
+            <a href="https://snyk.io/" target="_blank" class="font-bold link">
+                Snyk
+            </a>{" "}
+            for code quality, security vulnerabilities, and vulnerable dependencies.
+        </p>
+    </div>
+
+    <div>
+        <div class="mb-5 w-full text-3xl font-bold">Current works in progress (coming soon)</div>
     </div>
 
     <HorizontalCard
-        title="Tauri Application templates"
+        title="DiskHealer"
         img="/project.svg"
         imgWidth="50"
-        desc="Cookie-Cutter templates with many pre-configured plugins to build native desktop CLI, GUI, and service applications with Rust and the Tauri framework."
+        desc="Rust, Crux, Tauri, and Ratatui based GUI and TUI desktop application to check and maintain the health of hard disks, flash drives, and the data stored on them."
         url="https://github.com/judcole"
     />
     <div class="divider my-0"></div>
+    <HorizontalCard
+        title="Tauri Application Templates"
+        img="/project.svg"
+        imgWidth="50"
+        desc="Cookie-Cutter templates with many pre-configured packages and plugins to build native desktop CLI, GUI, TUI, and service applications with Rust and the Crux, Ratatui, and Tauri frameworks."
+        url="https://github.com/judcole"
+    />
 
     <div>
         <div class="mt-5 mb-5 w-full text-3xl font-bold">Public on GitHub</div>
@@ -45,7 +105,7 @@ import BaseLayout from "../layouts/BaseLayout.astro"
         title="Sublime Text Editor Link Follower Plugin"
         img="/project.svg"
         imgWidth="50"
-        desc="A plugin for the Sublime Text Editor to follow file links and Web URLs."
+        desc="A Python plugin for the Sublime Text Editor to follow file links and Web URLs in Markdown documents."
         url="https://github.com/judcole/st-link-follower"
     />
     <div class="divider my-0"></div>
@@ -71,10 +131,10 @@ import BaseLayout from "../layouts/BaseLayout.astro"
     </div>
 
     <HorizontalCard
-        title="Incus VM build templates"
+        title="Incus VM and container build templates"
         img="/project.svg"
         imgWidth="50"
-        desc="Ansible, Bash, Incus, and Packer scripts to build Fedora and Arch Linux VMs for a basic workstation and a full development environment."
+        desc="Ansible, Bash, Incus, and Packer scripts to automatically build Fedora and Arch Linux VMs for a basic workstation and a full development environment, and various containers for safe use of various tools and utilities."
         url="https://github.com/judcole"
     />
     <div class="divider my-0"></div>
@@ -82,7 +142,7 @@ import BaseLayout from "../layouts/BaseLayout.astro"
         title="VMware VM build templates"
         img="/project.svg"
         imgWidth="50"
-        desc="Ansible, Bash, and Packer scripts to build Debian, Fedora, macOS, and Windows VMs for a basic workstation and a full development environment."
+        desc="Ansible, Bash, and Packer scripts to automatically build Debian, Fedora, macOS, and Windows VMs for a basic workstation and a full development environment."
         url="https://github.com/judcole"
     />
     <div class="divider my-0"></div>
@@ -90,8 +150,15 @@ import BaseLayout from "../layouts/BaseLayout.astro"
         title="Web Site Infrastructure"
         img="/project.svg"
         imgWidth="50"
-        desc="My personal portfolio site and several other public sites are built, hosted, and managed on Scaleway Debian hosts running Nomad and Podman for container orchestration, NGINX and Fabio for scaling and load balancing, and Gatus and Bezel for monitoring and alerting. All infrastructure is configured and managed using Terraform and Ansible."
+        desc="My personal portfolio site and several other public sites are built in Astro (TypeScript) and deployed to Scaleway Debian hosts running Nomad and Podman for container orchestration, Fabio and NGINX for scaling and load balancing, and Gatus and Bezel for monitoring and alerting. All infrastructure is configured and managed using Terraform and Ansible."
         url="https://github.com/judcole"
     />
     <div class="divider my-0"></div>
+    <HorizontalCard
+        title="Windows Print to PDF driver"
+        img="/project.svg"
+        imgWidth="50"
+        desc="Rust and PowerShell IPP (Internet Printing Protocol) and LPD/LPR (Line Printer Daemon / Line Printer Remote) driver and installer for Microsoft Windows to enable any Windows application to print directly to Adobe PDF files."
+        url="https://github.com/judcole"
+    />
 </BaseLayout>

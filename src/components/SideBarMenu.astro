@@ -1,4 +1,8 @@
 ---
+// 2026-12-19   Jud Cole Portfolio sidebar menu
+
+// spell-checker: ignore aiandml
+
 const { sideBarActiveItemID } = Astro.props
 const activeItemClass = "bg-base-200" // For primary color replace value with `active` class
 ---
@@ -20,27 +24,32 @@ const activeItemClass = "bg-base-200" // For primary color replace value with `a
         </a>
     </li>
     <li>
-        <a class="py-3 text-xl" id="recommendations" href="/recommendations/">
-            Recommendations
-        </a>
-    </li>
-    <li>
-        <a class="py-3 text-xl" id="books" href="/books/">
-            Books
-        </a>
-    </li>
-    <li>
-        <a class="py-3 text-xl" id="projects" href="/projects/">
-            Projects
-        </a>
-    </li>
-    <!-- <li><a class="py-3 text-base" id="services" href="/services">Services</a></li> -->
-    <!-- <li><a class="py-3 text-base" id="store" href="/store">Store</a></li> -->
-    <li>
         <a class="py-3 text-xl" id="blog" href="/blog/">
             Blog
         </a>
     </li>
+    <li>
+        <a class="py-3 text-xl" id="aiandml" href="/aiandml/">
+            AI, SI, and ML
+        </a>
+    </li>
+    <li>
+        <a class="py-3 text-xl" id="projects" href="/projects/">
+            Recent projects
+        </a>
+    </li>
+    <li>
+        <a class="py-3 text-xl" id="books" href="/reading/">
+            Recommended reading
+        </a>
+    </li>
+    <li>
+        <a class="py-3 text-xl" id="references" href="/references/">
+            Professional references
+        </a>
+    </li>
+    <!-- <li><a class="py-3 text-base" id="services" href="/services">Services</a></li> -->
+    <!-- <li><a class="py-3 text-base" id="store" href="/store">Store</a></li> -->
     <li>
         <a id="email-resume" class="py-3 text-xl" href="" target="_blank">
             Email for a resume
